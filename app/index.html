@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeLedger — The Rahma Family Budget</title>
+<meta name="description" content="HomeLedger is the Rahma family's household budget: income, spending, budgets, savings goals, bills and monthly reports, all in one place.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">$</span>
+      <span class="brand-text">
+        <strong>HomeLedger</strong>
+        <small>The Rahma Family Budget</small>
+      </span>
+    </a>
+    <p class="period">
+      <span class="period-label">Budget month</span>
+      <strong>November 2026</strong>
+      <span class="period-note">29 days in &middot; 1 day left</span>
+    </p>
+  </div>
+  <nav class="mainnav" aria-label="Sections">
+    <div class="wrap mainnav-inner">
+      <a href="#/" data-nav="dashboard">Dashboard</a>
+      <a href="#/transactions" data-nav="transactions">Transactions</a>
+      <a href="#/budgets" data-nav="budgets">Budgets</a>
+      <a href="#/goals" data-nav="goals">Goals</a>
+      <a href="#/bills" data-nav="bills">Bills</a>
+      <a href="#/reports" data-nav="reports">Reports</a>
+    </div>
+  </nav>
+</header>
+
+<main id="view" class="wrap" tabindex="-1"></main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p><strong>HomeLedger</strong> keeps the Rahma household's money in one place. Figures are the family's own records for November 2026; everything is stored on this device, nothing leaves it.</p>
+    <p class="footer-links">
+      <a href="#/">Dashboard</a> &middot;
+      <a href="#/transactions">Transactions</a> &middot;
+      <a href="#/budgets">Budgets</a> &middot;
+      <a href="#/goals">Goals</a> &middot;
+      <a href="#/bills">Bills</a> &middot;
+      <a href="#/reports">Reports</a>
+    </p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
